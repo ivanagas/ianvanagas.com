@@ -10,7 +10,13 @@ count: 9
 
 - [ianvanagas.com](/): This website built with Astro. Moved from Wordpress. 
 
+- Bluesky mentions (retired): Sent mentions of keyword on Bluesky to Slack.
+
 - [Birthday Bot](https://github.com/PostHog/birthday-bot): A Slack bot that automatically collects and posts birthday messages.
+
+- [Add to Claude projects](https://github.com/ivanagas/addtoclaudeproject) (retired): A Chrome extension that helped you add content to your Claude project from anywhere.
+
+- Shotposter (retired): An easy way to create good looking screenshot essays for social.
 
 - [Iliad Translations](https://www.iliadtranslations.com/): A site dedicated to summarizing and comparing translations of the Iliad of Homer.
 
