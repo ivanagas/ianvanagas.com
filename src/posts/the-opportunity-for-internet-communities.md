@@ -54,4 +54,4 @@ Lots of people are making a living creating for internet communities. Many more 
 
 * * *
 
-The future of internet communities is bright, and there is still plenty of opportunities to pursue. It is something I will be looking into more. If you have any thoughts or suggestions, [message me on Twitter](http://twitter.com/ianvanagas) or [send me an email](mailto:ianvanagas@gmail.com).
+The future of internet communities is bright, and there is still plenty of opportunities to pursue. It is something I will be looking into more. If you have any thoughts or suggestions, [message me on Twitter](http://twitter.com/ianvanagas) or [send me an email](mailto:hi@ianvanagas.com).
